@@ -32,14 +32,20 @@ fecham algo, depois de você confirmar):
   apagada. Os arquivos do GTA V não são tocados.
 - **Fechar FiveM:** encerra os processos do FiveM, como o Gerenciador de Tarefas faria.
 - **Modo otimização** (desligado por padrão): ao entrar, coloca o GTA em prioridade alta, pode trocar
-  o plano de energia para alto desempenho (e volta ao anterior quando o jogo fecha) e marca a placa de
-  vídeo dedicada para o FiveM nas configurações do Windows.
+  o plano de energia para alto desempenho (e volta ao anterior quando o jogo fecha), marca a placa de
+  vídeo dedicada para o FiveM nas configurações do Windows e, enquanto o jogo roda, deixa navegadores e
+  launchers com prioridade mais baixa (Discord, OBS e Spotify ficam de fora; tudo volta quando o jogo fecha).
 - **Gráficos do GTA:** troca opções gráficas do arquivo de configurações do FiveM. Antes da primeira
   troca, o launcher guarda uma cópia do seu arquivo original e o botão **Restaurar meus gráficos**
   devolve ele exatamente como era.
-- **Game Bar e Modo de Jogo:** liga ou desliga essas opções do Windows, as mesmas de
-  *Configurações → Jogos*.
+- **Game Bar, Modo de Jogo e jogos em janela:** liga ou desliga essas opções do Windows, as mesmas de
+  *Configurações → Jogos* e *Configurações → Tela → Elementos gráficos*.
 - **Fechar programas pesados:** fecha só os programas que você marcar na lista.
+- **Checagem do PC:** só lê informações do computador (monitor, bateria, memória, disco e driver de
+  vídeo). Se você clicar em **Usar X Hz**, o launcher troca a taxa do monitor e pergunta se a tela ficou
+  boa; sem resposta em 15 segundos, volta sozinho para a taxa de antes.
+- **Limpeza do PC:** apaga o cache de shaders da placa de vídeo e arquivos temporários do Windows com
+  mais de 1 dia. O Windows e o driver recriam esses arquivos quando precisam.
 - **Pacote para a staff:** cria um arquivo `.zip` na sua Área de Trabalho (veja a seção 4).
 - **Atualizar:** baixa a versão nova do launcher, confere se o arquivo é o original e troca o
   programa.
