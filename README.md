@@ -15,4 +15,6 @@ Ou veja todas as versões em [Releases](../../releases).
 > O Windows pode mostrar "O Windows protegeu o computador" porque o `.exe` não tem assinatura digital.
 > Clique em **Mais informações → Executar assim mesmo**.
 
+Ao usar o launcher, você concorda com os [Termos de uso e privacidade](TERMOS.md). Resumo: ele não coleta nem envia seus dados.
+
 Este repositório só tem os arquivos para download.
