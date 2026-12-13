@@ -1,2 +1,18 @@
-# legacysp-launcher-releases
-Downloads do LegacySP Launcher (FiveM). Baixe o .exe em Releases.
+# LegacySP Launcher — Downloads
+
+Launcher oficial da cidade **LegacySP** (FiveM).
+
+## Baixar
+👉 **[Baixar a versão mais recente](../../releases/latest/download/LegacySP-Launcher.exe)**
+
+Ou veja todas as versões em [Releases](../../releases).
+
+## Como usar
+1. Baixe o `LegacySP-Launcher.exe` e abra. Não precisa instalar.
+2. Clique em **ENTRAR NA CIDADE**.
+3. Quando sair versão nova, o launcher avisa e se atualiza sozinho.
+
+> O Windows pode mostrar "O Windows protegeu o computador" porque o `.exe` não tem assinatura digital.
+> Clique em **Mais informações → Executar assim mesmo**.
+
+Este repositório só tem os arquivos para download.
