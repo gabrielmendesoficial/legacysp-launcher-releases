@@ -7,15 +7,19 @@ informações ele usa e quais são as regras de uso. Ao baixar e usar o launcher
 estes termos. Se não concordar, é só não usar: você continua podendo entrar na cidade direto pelo
 FiveM.
 
+A cidade **LegacySP** e o **LegacySP Launcher** são produtos da **FTWNationalProductions**,
+responsável pelo launcher e por estes termos.
+
 ## 1. O que é o launcher
 
-O launcher é um programa gratuito, feito pela equipe da cidade **LegacySP**, para facilitar a
-entrada no servidor de roleplay e resolver problemas comuns do FiveM. Ele **não** substitui o FiveM
+O launcher é um programa gratuito da **FTWNationalProductions** para os jogadores da cidade **LegacySP**.
+Ele facilita a entrada no servidor de roleplay e resolve problemas comuns do FiveM. Ele **não** substitui o FiveM
 nem o GTA V: os dois precisam estar instalados e funcionando no seu PC.
 
 O launcher **não tem vínculo** com a Rockstar Games, a Take-Two Interactive ou a Cfx.re (FiveM).
-GTA, Grand Theft Auto e FiveM são marcas dos seus respectivos donos. Sua conta Rockstar, sua conta
-Cfx.re e o próprio jogo continuam seguindo os termos dessas empresas.
+GTA, Grand Theft Auto e FiveM são marcas dos seus respectivos donos. O nome e a marca LegacySP
+pertencem à FTWNationalProductions. Sua conta Rockstar, sua conta Cfx.re e o próprio jogo continuam
+seguindo os termos dessas empresas.
 
 ## 2. O que ele faz no seu computador
 
@@ -57,12 +61,12 @@ serviços recebem o endereço IP do seu computador:
 
 | Para quê | Para onde |
 |---|---|
-| Notícias, links da cidade e verificação de atualização | GitHub (repositório público da LegacySP) |
+| Notícias, links da cidade e verificação de atualização | GitHub (repositório público da LegacySP / FTWNationalProductions) |
 | Status da cidade (online, jogadores, ping) | Lista oficial de servidores da Cfx.re e o próprio servidor da cidade |
 | Imagens do banner e da logo, se configuradas | O endereço da imagem definido pela equipe |
 | Links de Discord, site e loja | Só abrem no seu navegador quando você clica |
 
-Esses serviços têm as próprias políticas de privacidade. A equipe da LegacySP não recebe nenhum
+Esses serviços têm as próprias políticas de privacidade. A FTWNationalProductions e a equipe da LegacySP não recebem nenhum
 relatório de uso do launcher.
 
 **No seu computador**, o launcher guarda:
@@ -89,12 +93,12 @@ pasta. Se preferir, abra o `.zip` e confira antes de enviar.
 
 - O launcher é fornecido **de graça e "como está"**, sem garantia de que vai funcionar em todos os
   computadores ou de que vai resolver todo problema do jogo.
-- A equipe da LegacySP não se responsabiliza por perda de dados, travamentos ou outros problemas
+- A FTWNationalProductions e a equipe da LegacySP não se responsabilizam por perda de dados, travamentos ou outros problemas
   causados pelo uso do launcher, dentro do permitido pela lei. As limpezas apagam só cache, que o
   FiveM baixa de novo.
 - Baixe o launcher **só pelos canais oficiais da cidade** (repositório oficial no GitHub ou link
   divulgado pela staff). Versões de outros lugares podem ter sido modificadas.
-- É proibido modificar, redistribuir como se fosse seu ou usar o launcher para prejudicar o servidor
+- O launcher, seu nome e seu visual são da FTWNationalProductions. É proibido modificar, redistribuir como se fosse seu ou usar o launcher para prejudicar o servidor
   ou outros jogadores.
 - As **regras da cidade** (conduta no roleplay, punições, loja e doações) são separadas destes termos
   e continuam valendo dentro do servidor.
@@ -106,4 +110,9 @@ atual, e o link **Termos e privacidade** no launcher sempre abre a versão mais 
 
 ## 7. Contato
 
-Dúvidas sobre o launcher ou sobre estes termos: fale com a staff pelo Discord oficial da LegacySP.
+Dúvidas sobre o launcher ou sobre estes termos: fale com a staff pelo Discord oficial da LegacySP, que
+encaminha para a FTWNationalProductions quando for preciso.
+
+---
+
+© 2026 FTWNationalProductions. LegacySP é um produto FTWNationalProductions.
