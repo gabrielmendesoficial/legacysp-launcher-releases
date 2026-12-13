@@ -1,0 +1,30 @@
+{
+  "subtitulo": "São Paulo Roleplay • A cidade que nunca para",
+  "ip": "189.46.228.170:32516",
+  "cfxCode": "7lazre",
+  "discord": "",
+  "site": "",
+  "loja": "",
+  "banner": "",
+  "logo": "",
+  "noticias": [
+    {
+      "tag": "NOVO",
+      "data": "13/12/2026",
+      "titulo": "Pacote para a staff",
+      "texto": "Abriu ticket? Clique em \"Pacote p/ staff\": o launcher cria um .zip na Área de Trabalho com os logs e os dados do PC. É só anexar."
+    },
+    {
+      "tag": "DICA",
+      "data": "12/12/2026",
+      "titulo": "Textura bugada ou crash ao entrar?",
+      "texto": "Use \"Limpar cache\" em Ferramentas. Se continuar, tente a \"Limpeza completa\"."
+    },
+    {
+      "tag": "AVISO",
+      "data": "12/12/2026",
+      "titulo": "Travou ou caiu da cidade?",
+      "texto": "Use \"Fechar FiveM\" e entre de novo. Se o problema continuar, chame a staff."
+    }
+  ]
+}
