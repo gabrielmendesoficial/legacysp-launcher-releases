@@ -131,7 +131,9 @@ Por isso:
 ## 7. Mudanças nestes termos
 
 Estes termos podem mudar quando o launcher ganhar funções novas. A data no topo indica a versão
-atual, e o link **Termos e privacidade** no launcher sempre abre a versão mais recente.
+atual, e o link **Termos e privacidade** no launcher sempre abre a versão mais recente. Quando os
+termos mudarem, o launcher pede que você leia e aceite a nova versão antes de continuar usando; se não
+concordar, é só fechar e não usar o launcher.
 
 ## 8. Contato
 
