@@ -55,7 +55,8 @@ Windows, **não** lê nem altera a memória do jogo e **não** mexe em arquivos 
 acima.
 
 Todas as mudanças de configuração podem ser desfeitas pelo próprio launcher ou pelas configurações
-do Windows. Mesmo assim, use essas opções sabendo que elas alteram configurações do seu PC.
+do Windows. Mesmo assim, elas alteram configurações do seu PC e quem decide usar cada uma é você
+(veja a seção 5).
 
 ## 3. Privacidade: quais dados o launcher usa
 
@@ -95,13 +96,31 @@ mandá-lo para a staff, por exemplo anexando num ticket. Os logs do FiveM podem 
 como seu nome no jogo, servidores que você acessou e o nome de usuário do Windows em caminhos de
 pasta. Se preferir, abra o `.zip` e confira antes de enviar.
 
-## 5. Regras de uso
+## 5. Responsabilidade pelas alterações no seu PC
+
+O launcher é uma **ferramenta**. A FTWNationalProductions e a LegacySP apenas a disponibilizam e
+deixam você livre para fazer, ou não, as alterações que quiser no seu próprio computador. Nenhuma
+otimização, ajuste do Windows, troca de gráficos, troca do monitor, limpeza ou fechamento de programa
+acontece sem que **você** ligue a opção ou clique no botão.
+
+Por isso:
+
+- A decisão de usar cada opção, e o resultado dela no seu computador, são **responsabilidade sua**.
+  Leia a descrição de cada opção antes de usar. Se não tiver certeza, deixe como está ou peça ajuda à
+  staff antes.
+- A FTWNationalProductions e a equipe da LegacySP **não se responsabilizam** por danos, perda de
+  dados, mau funcionamento, travamentos ou queda de desempenho no seu computador causados pelas
+  alterações que você escolher fazer, inclusive por falta de experiência com as configurações do
+  próprio PC, nem por mudanças feitas fora do launcher, dentro do que a lei permite.
+- Sempre que possível, o launcher oferece um jeito de desfazer: **Restaurar meus gráficos**, desligar
+  a opção, a volta automática da taxa do monitor. O Windows também permite desfazer os ajustes pelas
+  próprias configurações. As limpezas apagam só arquivos que o FiveM, o Windows e o driver de vídeo
+  recriam sozinhos.
+
+## 6. Regras de uso
 
 - O launcher é fornecido **de graça e "como está"**, sem garantia de que vai funcionar em todos os
   computadores ou de que vai resolver todo problema do jogo.
-- A FTWNationalProductions e a equipe da LegacySP não se responsabilizam por perda de dados, travamentos ou outros problemas
-  causados pelo uso do launcher, dentro do permitido pela lei. As limpezas apagam só cache, que o
-  FiveM baixa de novo.
 - Baixe o launcher **só pelos canais oficiais da cidade** (repositório oficial no GitHub ou link
   divulgado pela staff). Versões de outros lugares podem ter sido modificadas.
 - O launcher, seu nome e seu visual são da FTWNationalProductions. É proibido modificar, redistribuir como se fosse seu ou usar o launcher para prejudicar o servidor
@@ -109,12 +128,12 @@ pasta. Se preferir, abra o `.zip` e confira antes de enviar.
 - As **regras da cidade** (conduta no roleplay, punições, loja e doações) são separadas destes termos
   e continuam valendo dentro do servidor.
 
-## 6. Mudanças nestes termos
+## 7. Mudanças nestes termos
 
 Estes termos podem mudar quando o launcher ganhar funções novas. A data no topo indica a versão
 atual, e o link **Termos e privacidade** no launcher sempre abre a versão mais recente.
 
-## 7. Contato
+## 8. Contato
 
 Dúvidas sobre o launcher ou sobre estes termos: fale com a staff pelo Discord oficial da LegacySP, que
 encaminha para a FTWNationalProductions quando for preciso.
