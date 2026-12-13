@@ -1,6 +1,6 @@
 # LegacySP Launcher — Downloads
 
-Launcher oficial da cidade **LegacySP** (FiveM).
+Launcher oficial da cidade **LegacySP** (FiveM), um produto **FTWNationalProductions**.
 
 ## Baixar
 👉 **[Baixar a versão mais recente](../../releases/latest/download/LegacySP-Launcher.exe)**
@@ -18,3 +18,6 @@ Ou veja todas as versões em [Releases](../../releases).
 Ao usar o launcher, você concorda com os [Termos de uso e privacidade](TERMOS.md). Resumo: ele não coleta nem envia seus dados.
 
 Este repositório só tem os arquivos para download.
+
+---
+© 2026 FTWNationalProductions. LegacySP é um produto FTWNationalProductions.
