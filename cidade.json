@@ -7,7 +7,8 @@
   "loja": "",
   "banner": "",
   "logo": "",
-  "termosVersao": "2026-12-13",
+  "termosVersao": "2026-12-27",
+  "reinicios": [ "09:00", "19:00" ],
   "noticias": [
     {
       "tag": "NOVO",
