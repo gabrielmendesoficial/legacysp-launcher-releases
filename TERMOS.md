@@ -1,6 +1,6 @@
 # Termos de uso e privacidade — LegacySP Launcher
 
-*Última atualização: 13/12/2026*
+*Última atualização: 27/12/2026*
 
 Este documento explica o que o **LegacySP Launcher** ("launcher") faz no seu computador, quais
 informações ele usa e quais são as regras de uso. Ao baixar e usar o launcher, você concorda com
@@ -24,7 +24,8 @@ seguindo os termos dessas empresas.
 ## 2. O que ele faz no seu computador
 
 Tudo abaixo acontece **só quando você clica** no botão correspondente (e, nas ações que apagam ou
-fecham algo, depois de você confirmar):
+fecham algo, depois de você confirmar), com uma exceção: o diagnóstico também lê os registros quando o
+jogo fecha.
 
 - **Entrar na cidade:** abre o FiveM já conectado ao servidor.
 - **Limpar cache / Limpeza completa:** apaga pastas de cache do FiveM (`cache`, `server-cache`,
@@ -40,13 +41,21 @@ fecham algo, depois de você confirmar):
   devolve ele exatamente como era.
 - **Game Bar, Modo de Jogo e jogos em janela:** liga ou desliga essas opções do Windows, as mesmas de
   *Configurações → Jogos* e *Configurações → Tela → Elementos gráficos*.
-- **Fechar programas pesados:** fecha só os programas que você marcar na lista.
+- **Fechar programas pesados:** fecha só os programas que você marcar na lista, inclusive o que ficaria
+  rodando na bandeja ou em segundo plano, sem salvar o que estiver aberto neles. Navegador que continuar
+  com uma janela aberta não é forçado.
+- **Diagnóstico de erros:** quando você clica em analisar, e também sozinho quando o jogo fecha com o
+  launcher aberto, lê os registros recentes do FiveM (ou a mensagem que você colar), mostra até onde o
+  jogo chegou e sugere o que fazer. A análise acontece no seu PC e nada é enviado. São
+  sugestões: não há garantia de que vão resolver.
 - **Checagem do PC:** só lê informações do computador (monitor, bateria, memória, disco e driver de
   vídeo). Se você clicar em **Usar X Hz**, o launcher troca a taxa do monitor e pergunta se a tela ficou
   boa; sem resposta em 15 segundos, volta sozinho para a taxa de antes.
 - **Limpeza do PC:** apaga o cache de shaders da placa de vídeo e arquivos temporários do Windows com
   mais de 1 dia. O Windows e o driver recriam esses arquivos quando precisam.
 - **Pacote para a staff:** cria um arquivo `.zip` na sua Área de Trabalho (veja a seção 4).
+- **Me avise:** enquanto estiver ligado, confere o status da cidade a cada 15 segundos, mesmo minimizado, e
+  mostra uma notificação do Windows quando ela voltar ou abrir vaga.
 - **Atualizar:** baixa a versão nova do launcher, confere se o arquivo é o original e troca o
   programa.
 
